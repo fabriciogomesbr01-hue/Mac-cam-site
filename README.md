@@ -1,15 +1,18 @@
-# Site MAC CAM — pronto para GitHub Pages
+# MAC CAM — Site institucional
 
-Estado: rascunho preparado, não publicado. `index.html` é o protótipo aprovado pendente de fotos reais, dados oficiais e autorização da empresa.
+Site público da MAC CAM Construções e Serviços (construtora no Espírito Santo):
+obras comerciais, reforma/retrofit e manutenção predial sem parar a operação do cliente.
 
-## Publicação (depois da aprovação)
-1. Criar repositório (ideal: organização da MAC CAM, com Fabricio como administrador).
-2. Enviar `index.html` para a branch principal.
-3. Ativar GitHub Pages a partir da branch principal.
-4. Conferir o endereço `usuario.github.io/repositorio`.
-5. Quando houver domínio próprio, apontar o DNS para o GitHub Pages e ativar HTTPS.
+Publicado em: https://fabriciogomesbr01-hue.github.io/Mac-cam-site/
 
-## Antes de publicar
-- Substituir fotos placeholder por fotos reais de obras.
-- Confirmar WhatsApp comercial, endereço, e-mail e uso dos nomes de clientes.
-- Adicionar favicon, imagem de compartilhamento, sitemap e dados estruturados locais.
+## Estrutura
+- `index.html` — página principal
+- `reforma-comercial.html`, `manutencao-predial.html`, `construcao-comercial.html` — páginas de serviço (SEO)
+- `assets/` — CSS, JS, logo e imagens
+- `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `404.html`
+
+## Pendências para a versão final
+- Fotos reais de obras (antes/durante/depois)
+- WhatsApp comercial (preencher `WHATSAPP` em `assets/main.js`), endereço e e-mail oficiais
+- Domínio próprio: ao conectar, atualizar as URLs canônicas/sitemap/robots para o domínio
+- Perfil da Empresa no Google, LinkedIn e Instagram em nome da empresa

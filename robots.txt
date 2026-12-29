@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fabriciogomesbr01-hue.github.io/Mac-cam-site/sitemap.xml
