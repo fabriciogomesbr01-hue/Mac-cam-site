@@ -15,6 +15,9 @@ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)retur
   const end=+e.target.dataset.count;let n=0;
   const tick=()=>{n+=Math.max(1,Math.round(end/28));if(n>=end)n=end;e.target.textContent=n;if(n<end)requestAnimationFrame(tick)};tick();}),{threshold:.5});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+const tipoPorPagina={'manutencao-predial.html':'Manutenção predial programada','construcao-comercial.html':'Construção comercial nova','reforma-comercial.html':'Reforma / retrofit comercial'};
+const tipoSel=document.getElementById('f-tipo');
+if(tipoSel){const padrao=tipoPorPagina[location.pathname.split('/').pop()];if(padrao)tipoSel.value=padrao;}
 const form=document.getElementById('quote-form');
 if(form){form.addEventListener('submit',e=>{e.preventDefault();
   const v=id=>document.getElementById(id).value.trim();
