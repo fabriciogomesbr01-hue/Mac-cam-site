@@ -1,6 +1,6 @@
 
 // Número comercial a confirmar pela empresa (formato: 55 + DDD + número)
-const WHATSAPP = "";
+const WHATSAPP = "5527997029114";
 document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
 const menuBtn=document.querySelector('.menu-btn'),mainNav=document.querySelector('nav.main');
 if(menuBtn){menuBtn.addEventListener('click',()=>{const open=mainNav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open);menuBtn.textContent=open?'✕':'☰';});
